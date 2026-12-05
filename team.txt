@@ -1,4 +1,3 @@
 project: oss-hw2-1376
 owner: kimsangwan
-status: main-kimsangwan
-
+status: merged-1376 by kimsangwan
